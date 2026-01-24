@@ -52,6 +52,9 @@
         padding: 10px 20px;
         border-radius: 5px;
     }
+    .navbar .hamburger {
+        display: none;
+    }
 
 
     /* Banner */
@@ -220,6 +223,8 @@
     }
     .navbar .menu {
         margin-bottom: 30px;
+        display: none;
+        flex-wrap: wrap;
     }
     .navbar .menu ul {
         display: flex;
@@ -235,6 +240,9 @@
         text-decoration: none;
         color: white;
     }
+    .navbar .button {
+        display: none;
+    }
     .navbar .button a {
         text-decoration: none;
         color: white;
@@ -242,12 +250,27 @@
         padding: 10px 20px;
         border-radius: 5px;
     }
+    .navbar .hamburger {
+        width: 50px;
+        cursor:pointer;
+    }
+    .navbar .menu.active {
+        display: block;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .navbar .menu.active ul {
+        display: flex;
+        flex-direction: column;
+    }
     nav {
         display: flex;
         width: 100%;
-        max-widt: 768px;
+        max-width: 768px;
         align-items: center;
         justify-content: space-between;
+        flex-wrap: wrap;
     }
 
 }
